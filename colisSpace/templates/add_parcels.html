@@ -4,7 +4,10 @@
 {% endblock %}
 {% block content%}
     <h2>Ajout de colis</h2>
-    <form action="">
-        
+    <form method="post">
+        {% csrf_token %}
+        {{ form }} 
+        <button type="submit">Envoyer</button>  
     </form>
+    <a href="/">Acceuil</a>
 {% endblock %}
