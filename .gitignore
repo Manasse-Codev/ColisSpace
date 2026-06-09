@@ -25,6 +25,7 @@ media/
 
 # PyCharm
 .idea/
+/public/static
 
 # Fichiers système Windows
 Thumbs.db
