@@ -1,0 +1,34 @@
+# Environnement virtuel
+venv/
+.venv/
+env/
+.env/
+
+# Cache Python
+__pycache__/
+*.py[cod]
+
+# Fichiers de base de données SQLite
+db.sqlite3
+
+# Variables d'environnement
+.env
+
+# Fichiers générés par Django
+media/
+
+# Logs
+*.log
+
+# VS Code
+.vscode/
+
+# PyCharm
+.idea/
+
+# Fichiers système Windows
+Thumbs.db
+Desktop.ini
+
+# Fichiers système macOS
+.DS_Store
